@@ -14,5 +14,6 @@ Discord-Bot zum steuern von Spotifymusik via spicetify
 -  Hoste den Bot auf einen Server und ändere den Port und die API bzw. Tokens
 
 
+
 Bei Fragen melde dich gerne über Discord bei mir.
 
