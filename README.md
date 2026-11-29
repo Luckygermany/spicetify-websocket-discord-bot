@@ -8,7 +8,7 @@ Discord-Bot zum steuern von Spotifymusik via spicetify
 
 2. Schritt
 
-- Erstelle einen Discord-Bot und hole dir den Bot-Token
+- Erstelle einen Discord-Bot und generiere dir ein Bot-Token
 
 3. Schritt
 -  Hoste den Bot auf einen Server und ändere den Port und die API bzw. Tokens
