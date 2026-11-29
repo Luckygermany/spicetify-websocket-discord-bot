@@ -5,8 +5,8 @@ import discord
 
 from spicetify import SpotifyServer, TrackInfo
 from spicetify.exceptions import NotConnectedError
-# nicht vergessen umstellen auf wss://luckyspanel.de/spotifyws
-# 
+
+
 API_KEY = "spicetify-API"
 DISCORD_BOT_TOKEN = "Discord-Bot Token"
 NOTIFY_CHANNEL_ID = ...
